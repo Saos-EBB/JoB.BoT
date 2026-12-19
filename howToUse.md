@@ -1,7 +1,7 @@
 # How to Use JoBBoT
 
 Step-by-step guide to get JoBBoT running on your own machine. For the full
-feature reference see [README.en.md](README.en.md); this file is just the
+feature reference see [docs/handbook.en.md](docs/handbook.en.md); this file is just the
 "what do I actually type" path.
 
 ## 1. Prerequisites
@@ -180,7 +180,7 @@ npm run anschreiben
 
 Flags go after `--`, e.g. `npm run anschreiben -- --limit=5` to only process
 the first 5 jobs while you're trying things out. See
-[README.en.md](README.en.md#pipeline) for the full flag reference
+[docs/handbook.en.md](docs/handbook.en.md#pipeline) for the full flag reference
 (`--source=`, `--data=`, `--scope=`, etc.).
 
 Output lands in:

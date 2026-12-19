@@ -1,8 +1,8 @@
 # JoBBoT
 
-<img src="docs/images/tschobbo.jpeg" alt="TschoBBo, the JoBBoT mascot" width="480">
+<img src="images/tschobbo.jpeg" alt="TschoBBo, the JoBBoT mascot" width="480">
 
-*[Deutsch](README.md)*
+*[Deutsch](handbook.md)*
 
 Local job scraper with an LLM cover-letter generator. Runs fully offline/
 local (llama.cpp), no cloud dependency. Pipeline: **Scrape → Filter → Cover
