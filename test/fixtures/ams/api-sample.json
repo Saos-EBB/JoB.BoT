@@ -1,0 +1,29 @@
+{
+  "results": [
+    {
+      "id": 1000001,
+      "title": "Applikationsentwickler (m/w/d)",
+      "summary": "Entwicklung und Wartung interner Anwendungen.",
+      "lastUpdatedAt": "2026-07-01T08:00:00",
+      "company": {
+        "name": "Beispiel Software GmbH",
+        "address": {
+          "municipality": "Linz",
+          "federalState": "Oberösterreich"
+        }
+      }
+    },
+    {
+      "id": 1000002,
+      "title": "IT-Techniker (m/w/d)",
+      "summary": "Betreuung von Arbeitsplätzen und Netzwerk.",
+      "lastUpdatedAt": "2026-07-02T08:00:00",
+      "company": {
+        "name": "Muster IT Services GmbH",
+        "address": {
+          "federalState": "Oberösterreich"
+        }
+      }
+    }
+  ]
+}

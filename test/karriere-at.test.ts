@@ -10,7 +10,7 @@ const detailHtml = readFileSync(`${FIXTURES}/detail.html`, 'utf8');
 
 const baseJob: ScrapedJob = {
   source: 'karriere.at',
-  url: 'https://www.karriere.at/jobs/7829963',
+  url: 'https://www.karriere.at/jobs/1000001',
   title: 'Test Job',
   company: 'Test GmbH',
   description: 'fallback',

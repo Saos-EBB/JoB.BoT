@@ -11,7 +11,7 @@ const detailNoJsonLdHtml = readFileSync(`${FIXTURES}/detail-no-jsonld.html`, 'ut
 
 const baseJob: Partial<ScrapedJob> = {
   source: 'jobs.at',
-  url: 'https://www.jobs.at/i/7811246',
+  url: 'https://www.jobs.at/i/1000001',
   title: 'Fallback Titel',
   company: 'Fallback GmbH',
 };
@@ -34,7 +34,7 @@ test('parseSearchPage: dedupliziert gleiche url innerhalb der Seite', () => {
 
 test('parseSearchPage: enthält bekannten Job aus der Fixture', () => {
   const jobs = parseSearchPage(searchHtml);
-  const job = jobs.find(j => j.url === 'https://www.jobs.at/i/7811246');
+  const job = jobs.find(j => j.url === 'https://www.jobs.at/i/1000001');
   assert.ok(job, 'erwarteter Job nicht gefunden');
   assert.strictEqual(job?.title, 'Lead Buyer für schweren Stahlbau (m/w/d)');
   assert.strictEqual(job?.company, 'Kranwerk Muster GmbH');
@@ -51,7 +51,7 @@ test('parseDetailPage: company + description nicht leer, location gesetzt, sourc
   assert.ok(job.company.length > 0, 'company leer');
   assert.ok(job.description.length > 0, 'description leer');
   assert.ok(job.location && job.location.length > 0, 'location leer');
-  assert.strictEqual(job.url, 'https://www.jobs.at/i/7811246');
+  assert.strictEqual(job.url, 'https://www.jobs.at/i/1000001');
 });
 
 test('parseDetailPage: Felder aus JSON-LD korrekt gemappt', () => {
@@ -72,7 +72,7 @@ test('parseDetailPage: "" → kein throw, baut aus base zusammen', () => {
 test('parseDetailPage: kein JSON-LD, aber c-job-detail-text-Artikel → description aus HTML-Fallback', () => {
   const job = parseDetailPage(detailNoJsonLdHtml, {
     source: 'jobs.at',
-    url: 'https://www.jobs.at/i/7881491',
+    url: 'https://www.jobs.at/i/1000003',
     title: 'Embedded-Software-Entwickler (m/w/d)',
     company: 'A + B Elektronik Ges.m.b.H.',
     location: 'Engerwitzdorf',

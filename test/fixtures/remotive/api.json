@@ -1,0 +1,25 @@
+{
+  "job-count": 2,
+  "jobs": [
+    {
+      "id": 1000001,
+      "url": "https://remotive.com/remote-jobs/software-dev/backend-engineer-1000001",
+      "title": "Backend Engineer",
+      "company_name": "Example Remote Inc.",
+      "candidate_required_location": "Worldwide",
+      "publication_date": "2026-07-01T08:00:00",
+      "salary": "",
+      "description": "<p>You build web applications in TypeScript together with a small remote team. We value code reviews, automated tests and short release cycles.</p><ul><li>Experience with Node.js</li><li>Good written English</li></ul>"
+    },
+    {
+      "id": 1000002,
+      "url": "https://remotive.com/remote-jobs/software-dev/junior-developer-1000002",
+      "title": "Junior Developer",
+      "company_name": "Sample Labs",
+      "candidate_required_location": "Europe",
+      "publication_date": "2026-07-02T08:00:00",
+      "salary": "40k-50k EUR",
+      "description": "<p>TypeScript.</p>"
+    }
+  ]
+}

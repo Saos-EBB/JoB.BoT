@@ -42,6 +42,6 @@ test('parseAmsResult: fällt auf "Österreich" zurück wenn beides fehlt', () =>
 });
 
 test('parseAmsResult: url enthält id', () => {
-  const job = parseAmsResult({ id: 22025446, title: 'Test', company: { name: 'X' } });
-  assert.strictEqual(job.url, 'https://jobs.ams.at/public/emps/jobs/22025446');
+  const job = parseAmsResult({ id: 1000001, title: 'Test', company: { name: 'X' } });
+  assert.strictEqual(job.url, 'https://jobs.ams.at/public/emps/jobs/1000001');
 });

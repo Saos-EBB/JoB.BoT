@@ -10,9 +10,9 @@ const detailHtml = readFileSync(`${FIXTURES}/detail.html`, 'utf8');
 
 const baseJob: ScrapedJob = {
   source: 'linkedin',
-  url: 'https://at.linkedin.com/jobs/view/software-engineer-m-f-x-at-anyline-4417618340',
+  url: 'https://at.linkedin.com/jobs/view/software-engineer-at-beispiel-1000001',
   title: 'Software Engineer (m/f/x)',
-  company: 'Anyline',
+  company: 'Beispiel Software GmbH',
   description: 'fallback',
 };
 

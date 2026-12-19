@@ -1,0 +1,25 @@
+[
+  {
+    "legal": "Example legal notice (the real API puts one here)."
+  },
+  {
+    "id": "1000001",
+    "date": "2026-07-01T08:00:00+00:00",
+    "company": "Example Remote Inc.",
+    "position": "Backend Engineer",
+    "location": "Worldwide",
+    "description": "<p>You build web applications in TypeScript together with a small remote team. We value code reviews, automated tests and short release cycles.</p><ul><li>Experience with Node.js</li><li>Good written English</li></ul>",
+    "url": "https://remoteok.com/remote-jobs/1000001",
+    "salary_min": 60000,
+    "salary_max": 80000
+  },
+  {
+    "id": "1000002",
+    "date": "2026-07-02T08:00:00+00:00",
+    "company": "Sample Labs",
+    "position": "Junior Frontend Developer",
+    "location": "Europe",
+    "description": "<p>React work.</p>",
+    "url": "https://remoteok.com/remote-jobs/1000002"
+  }
+]

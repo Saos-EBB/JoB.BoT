@@ -1,0 +1,47 @@
+{
+  "totalCount": 3,
+  "jobs": [
+    {
+      "title": "Backend Engineer",
+      "companyName": "Example Remote Inc.",
+      "guid": "https://himalayas.app/companies/example-remote/jobs/backend-engineer",
+      "locationRestrictions": [],
+      "description": "<p>You build web applications in TypeScript together with a small remote team. We value code reviews, automated tests and short release cycles.</p><ul><li>Experience with Node.js</li><li>Good written English</li></ul>",
+      "pubDate": 1782892800,
+      "minSalary": 60000,
+      "maxSalary": 80000,
+      "currency": "USD"
+    },
+    {
+      "title": "Junior Developer",
+      "companyName": "Sample Labs",
+      "guid": "",
+      "applicationLink": "https://himalayas.app/companies/sample-labs/jobs/junior-developer?utm_source=himalayas&utm_medium=api",
+      "locationRestrictions": [
+        "Austria",
+        "Germany",
+        "Switzerland",
+        "Italy",
+        "France",
+        "Spain",
+        "Portugal",
+        "Netherlands",
+        "Belgium",
+        "Poland"
+      ],
+      "excerpt": "React and testing.",
+      "pubDate": 1782979200
+    },
+    {
+      "title": "Data Engineer",
+      "companyName": "Demo Data Co.",
+      "guid": "https://himalayas.app/companies/demo-data/jobs/data-engineer",
+      "locationRestrictions": [
+        "Germany",
+        "Austria"
+      ],
+      "excerpt": "Pipelines in Python.",
+      "pubDate": 1783065600
+    }
+  ]
+}

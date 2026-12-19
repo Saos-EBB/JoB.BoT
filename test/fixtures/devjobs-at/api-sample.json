@@ -1,0 +1,44 @@
+{
+  "state": {
+    "loaderData": {
+      "routes/jobs/$canonical": {
+        "activeJobs": [
+          {
+            "model": {
+              "metaJobTitle": {
+                "title": "Junior Frontend Developer"
+              },
+              "company": {
+                "title": "Beispiel Web GmbH"
+              },
+              "slug": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa1",
+              "salaryYearRangeFrom": 38000,
+              "salaryYearRangeTo": 45000,
+              "metaOsmLocations": [
+                {
+                  "title": "Linz"
+                }
+              ],
+              "responsibilitiesExcerpt": "<p>React und TypeScript im Team.</p>",
+              "sortedAt": "2026-07-01T08:00:00.000Z"
+            }
+          },
+          {
+            "model": {
+              "metaJobTitle": {
+                "title": "Backend Developer Java"
+              },
+              "company": {
+                "title": "Muster Daten GmbH"
+              },
+              "slug": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa2",
+              "metaOsmLocations": [],
+              "responsibilitiesExcerpt": null,
+              "createdAt": "2026-07-02T08:00:00.000Z"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

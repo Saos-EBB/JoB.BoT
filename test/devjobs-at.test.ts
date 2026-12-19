@@ -10,9 +10,9 @@ const detailCtx = JSON.parse(readFileSync(`${FIXTURES}/api-detail-sample.json`, 
 
 const baseJob: ScrapedJob = {
   source: 'devjobs.at',
-  url: 'https://www.devjobs.at/job/53dc1b88e4074acc49f32b1e071d5d0f',
-  title: 'Flutter Developer',
-  company: 'Orbyz',
+  url: 'https://www.devjobs.at/job/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa1',
+  title: 'Junior Frontend Developer',
+  company: 'Beispiel Web GmbH',
   description: 'fallback',
 };
 

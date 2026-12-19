@@ -40,8 +40,8 @@ test('remotive: Region aus candidate_required_location', () => {
 test('weworkremotely: "Firma: Stelle" getrennt, Beschreibung entschlüsselt', () => {
   const jobs = parseWwrRss(readFileSync('test/fixtures/weworkremotely/programming.rss', 'utf8'));
   pflichtfelder(jobs, 'weworkremotely');
-  assert.equal(jobs[0].company, 'Celonis');
-  assert.ok(!jobs[0].title.includes('Celonis:'));
+  assert.equal(jobs[0].company, 'Example Remote Inc.');
+  assert.ok(!jobs[0].title.includes('Example Remote Inc.:'));
   assert.equal(jobs[0].location, 'Anywhere in the World');
   assert.ok(!jobs[0].description.includes('&lt;'));
 });

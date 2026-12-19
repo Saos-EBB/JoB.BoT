@@ -1,0 +1,40 @@
+{
+  "data": [
+    {
+      "slug": "backend-engineer-example-1000001",
+      "company_name": "Example Remote GmbH",
+      "title": "Backend Engineer (m/w/d)",
+      "description": "<p>Du entwickelst gemeinsam mit einem kleinen Team Webanwendungen in TypeScript und Java. Wir arbeiten mit Code-Reviews, automatisierten Tests und kurzen Release-Zyklen.</p><ul><li>Abgeschlossene Ausbildung in Informatik</li><li>Freude an sauberem Code</li></ul>",
+      "remote": true,
+      "url": "https://www.arbeitnow.com/jobs/companies/example-remote/backend-engineer-1000001",
+      "tags": [],
+      "job_types": [],
+      "location": "Berlin",
+      "created_at": 1782892800
+    },
+    {
+      "slug": "office-job-1000002",
+      "company_name": "Sample Office GmbH",
+      "title": "Office Manager (m/w/d)",
+      "description": "<p>Vor Ort.</p>",
+      "remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/sample-office/office-manager-1000002",
+      "tags": [],
+      "job_types": [],
+      "location": "München",
+      "created_at": 1782979200
+    },
+    {
+      "slug": "junior-dev-1000003",
+      "company_name": "Sample Labs GmbH",
+      "title": "Junior Developer (m/w/d)",
+      "description": "<p>React.</p>",
+      "remote": true,
+      "url": "https://www.arbeitnow.com/jobs/companies/sample-labs/junior-developer-1000003",
+      "tags": [],
+      "job_types": [],
+      "location": "Hamburg",
+      "created_at": 1783065600
+    }
+  ]
+}

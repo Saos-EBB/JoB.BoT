@@ -13,8 +13,8 @@ function antwort(res: Partial<PageResult> & { finalUrl?: string }): PageFetcher 
   });
 }
 
-const karriere = { source: 'karriere.at', url: 'https://www.karriere.at/jobs/10024392' };
-const linkedin = { source: 'linkedin', url: 'https://at.linkedin.com/jobs/view/irgendwas-4441961604' };
+const karriere = { source: 'karriere.at', url: 'https://www.karriere.at/jobs/1000001' };
+const linkedin = { source: 'linkedin', url: 'https://at.linkedin.com/jobs/view/irgendwas-1000002' };
 
 // ── Was auf jeder Quelle gilt ────────────────────────────────────────────────
 
@@ -51,7 +51,7 @@ test('karriere.at: 200 auf derselben Inserats-URL → online', async () => {
   assert.equal(v, 'online');
 });
 
-// Der real gemessene Fall: /jobs/10024392 antwortet mit 200, landet aber auf der
+// Der real gemessene Fall: /jobs/1000001 antwortet mit 200, landet aber auf der
 // Suchseite /jobs/wels. Ohne finalUrl wäre das von einem lebenden Inserat nicht
 // zu unterscheiden.
 test('karriere.at: 200, aber auf die Suchseite umgeleitet → offline', async () => {
@@ -63,7 +63,7 @@ test('karriere.at: 200, aber auf die Suchseite umgeleitet → offline', async ()
 
 test('karriere.at: angehängte Query macht ein lebendes Inserat nicht offline', async () => {
   const v = await checkOnline(karriere, antwort({
-    ok: true, status: 200, finalUrl: 'https://www.karriere.at/jobs/10024392?utm_source=x',
+    ok: true, status: 200, finalUrl: 'https://www.karriere.at/jobs/1000001?utm_source=x',
   }));
   assert.equal(v, 'online');
 });
