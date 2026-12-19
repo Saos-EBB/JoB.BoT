@@ -20,7 +20,7 @@
     "queries": [ { "params": "jobLevel=junior-job-level", "bereich": "it" } ]
   },
   "linkedin": {
-    "enabled": true,
+    "enabled": false,
     "queries": [
       { "keyword": "junior software developer", "location": "Oberösterreich, Österreich", "bereich": "it" },
       { "keyword": "junior softwareentwickler", "location": "Oberösterreich, Österreich", "bereich": "it" },

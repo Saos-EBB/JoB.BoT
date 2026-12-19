@@ -1,4 +1,6 @@
-const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36';
+// Eigener, ehrlicher User-Agent statt Browser-Tarnung. Gilt für alle Scraper.
+export const USER_AGENT = 'Mozilla/5.0 (compatible; JoBBoT/0.1; personal job search, low request rate)';
+const UA = USER_AGENT;
 
 // finalUrl ist die URL NACH allen Weiterleitungen (fetch folgt ihnen standardmässig).
 // Nachgemessen: karriere.at beantwortet ein abgelaufenes Inserat nicht mit 404, sondern

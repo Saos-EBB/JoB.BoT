@@ -1,4 +1,4 @@
-import { sleep } from '../lib/fetch-page.ts';
+import { sleep, USER_AGENT } from '../lib/fetch-page.ts';
 import { searchSlug } from '../lib/slugify.ts';
 import { usableQueries } from '../lib/query-schema.ts';
 import { normalizeDescription } from '../lib/normalize-description.ts';
@@ -7,7 +7,7 @@ import { finalizeResults } from '../lib/finalize-results.ts';
 import type { ScrapedJob, ScrapeOptions, ScraperAdapter } from './interface.ts';
 
 const BASE = 'https://www.jobs.at';
-const UA = 'Mozilla/5.0 (compatible; JobBot/0.1; +local)';
+const UA = USER_AGENT;
 const GRID_BATCH_SIZE = 10;
 
 export function parseSearchPage(html: string): Partial<ScrapedJob>[] {

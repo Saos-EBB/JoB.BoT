@@ -1,5 +1,6 @@
 import type { Page } from 'playwright';
 import { decodeEntitiesOnce } from './normalize-description.ts';
+import { USER_AGENT } from './fetch-page.ts';
 
 const OBFUSCATIONS: Array<[RegExp, string]> = [
   [/\s*\(at\)\s*|\s*\[at\]\s*/gi, '@'],
@@ -184,5 +185,4 @@ export function mitFehlerBremse<A, R>(find: (arg: A) => Promise<R>, max = MAX_FE
   };
 }
 
-export const FIRMENABC_USER_AGENT =
-  'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
+export const FIRMENABC_USER_AGENT = USER_AGENT;

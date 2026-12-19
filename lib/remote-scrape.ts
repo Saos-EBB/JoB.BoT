@@ -2,7 +2,7 @@ import type { QueryField, ScrapedJob, ScrapeOptions, ScraperAdapter, SourceQuery
 import { hinweisKanal, fehlerText } from './scrape-detail.ts';
 import { usableQueries } from './query-schema.ts';
 import { finalizeResults } from './finalize-results.ts';
-import { sleep } from './fetch-page.ts';
+import { sleep, USER_AGENT } from './fetch-page.ts';
 
 // Gemeinsamer Rahmen der Remote-Portale (RemoteOK, Remotive, We Work Remotely, Jobicy,
 // Himalayas, Arbeitnow): alle liefern Titel, Firma, Region und die volle Beschreibung
@@ -10,7 +10,7 @@ import { sleep } from './fetch-page.ts';
 // Adapter bringt nur noch "eine Anfrage → Jobs" mit; Schleife, Pause, Fortschritt,
 // URL-Dedup und das keep-Gate (lib/remote.ts über lib/scrape-setup.ts) stehen hier.
 
-const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36';
+const UA = USER_AGENT;
 const TIMEOUT_MS = 20_000;
 // Die APIs bitten um Zurückhaltung (Remotive: höchstens 4 Abrufe am Tag); eine Sekunde
 // zwischen zwei Anfragen desselben Portals reicht für die paar Anfragen pro Lauf.

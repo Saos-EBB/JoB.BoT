@@ -4,9 +4,10 @@ import { runDetailPhase, hinweisKanal, fehlerText } from '../lib/scrape-detail.t
 import type { ScrapedJob, ScrapeOptions, ScraperAdapter } from './interface.ts';
 import { usableQueries } from '../lib/query-schema.ts';
 import { finalizeResults } from '../lib/finalize-results.ts';
+import { USER_AGENT } from '../lib/fetch-page.ts';
 
 const BASE = 'https://www.devjobs.at';
-const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36';
+const UA = USER_AGENT;
 const MAX_PAGES = 20;
 // State-Poll-Fenster nach domcontentloaded: die Remix-Hydration kann auf langsamer
 // Hardware (oder unter Scheduler-Last neben anderen Adaptern) länger brauchen als
